@@ -41,7 +41,10 @@ export function OfflineScan() {
     } catch (e) { setProblem(e instanceof Error && e.message.startsWith("That file") ? e.message : "The reader couldn't start. Connect to the internet once so it can download, then it works offline."); }
     setStatus("");
   }
-  const save = async () => { await addScan(text); setScans(await listScans()); setText(""); };
+  async function save() {
+    try { await addScan(text); setScans(await listScans()); setText(""); }
+    catch { setProblem("This device wouldn't store the scan. Copy the text before you leave the page."); }
+  }
 
   return <>
     <div className="card form">

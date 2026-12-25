@@ -179,6 +179,7 @@ test("the offline scanner reads print with no network", async ({ page, context }
   await page.locator("input[type=file]").setInputFiles({ name: "board.png", mimeType: "image/png", buffer: Buffer.from(image, "base64") });
   await expect(page.getByLabel("What it says")).toHaveValue(/School opens at nine/, { timeout: 45_000 });
   await page.getByRole("button", { name: "Keep on This Device" }).click();
+  await expect(page.getByRole("heading", { name: "Kept on this device" })).toBeVisible();
   await context.setOffline(false);
   await signUp(page);
   await page.goto("/scan");
