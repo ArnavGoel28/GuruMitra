@@ -3,7 +3,11 @@
 A teaching app for schools where one teacher often has several classes, few resources and a weak connection. Teachers plan lessons, make worksheets,
 mark homework and build clash-free timetables. Students get a patient tutor. It works in 12 Indian languages.
 
-GuruMitra began as a hackathon project. This is a full rebuild of it as a personal project.
+> 🏆 **Winner, first place: Google Cloud Agentic AI Day Hackathon 2025.** Our team won the challenge "Empowering teachers in multi-grade classrooms"
+> with the original GuruMitra, at an event that drew 57,000+ participants and 9,100+ teams from across India.
+> [Read Google's announcement](https://blog.google/intl/en-in/company-news/seizing-our-moment-in-guinness-world-records/).
+
+This repository is a full rebuild of that winning project as a personal project.
 
 | For teachers | For students | For everyone |
 |---|---|---|
